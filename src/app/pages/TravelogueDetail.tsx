@@ -4,7 +4,7 @@ import { ChevronLeft, Share, PlusCircle, Bookmark, List, MapPin, X } from 'lucid
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { PlaceDetailSheet } from '../components/PlaceDetailSheet';
 import { ShareSheet } from '../components/ShareSheet';
-import { AnimatePresence, motion } from 'motion/react';
+import { AnimatePresence, motion } from 'framer-motion';
 
 const TABS = ['总览', 'Day1', 'Day2', 'Day3'];
 

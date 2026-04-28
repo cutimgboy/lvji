@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router';
 import { Star, Building2, Globe2, Plane, MapPin, ChevronDown, Menu } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { SettingsDrawer } from '../components/SettingsDrawer';
 
 const TABS = [

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router';
 import { ChevronLeft, HelpCircle, ChevronDown, ChevronUp, AlertCircle, Info, Clock, ShieldCheck, Users, Wallet } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 
 interface QAItemProps {
   question: string;

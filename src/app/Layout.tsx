@@ -2,7 +2,7 @@ import aiIconImage from 'figma:asset/c6120a8bb30da24041ad56c7ad1ab65237e0ad5d.pn
 import React from 'react';
 import { Outlet, useNavigate, useLocation } from 'react-router';
 import { Search, Map, MapPin, User, Globe } from 'lucide-react';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { ImageWithFallback } from './components/figma/ImageWithFallback';
 
 export default function Layout() {

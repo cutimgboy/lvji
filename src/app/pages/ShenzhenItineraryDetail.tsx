@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion, useDragControls } from 'motion/react';
+import { motion, useDragControls } from 'framer-motion';
 import { useNavigate, useLocation } from 'react-router';
 import { ChevronLeft, ChevronUp, MapPin, Cloud, ClipboardList, CheckSquare, Edit2, Car, Camera, ShieldCheck, Share, Settings, Ticket } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';

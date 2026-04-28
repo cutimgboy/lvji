@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router';
-import { motion, AnimatePresence, useDragControls } from 'motion/react';
+import { motion, AnimatePresence, useDragControls } from 'framer-motion';
 import { X, Plus, Star, CheckCircle, Navigation, ChevronRight, ChevronDown, Clock, MapPin as MapPinIcon, Phone, MessageSquareWarning, Share2, Heart } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import { ShareSheet } from './ShareSheet';

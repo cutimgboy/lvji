@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router';
 import { Search, ChevronDown, CloudRain, Crosshair, MapPin, Star } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import mapImage from 'figma:asset/3f754f9ede9dbc8280b31cd8814125d84dcaf398.png';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 
 import { PlaceDetailSheet } from '../components/PlaceDetailSheet';
 

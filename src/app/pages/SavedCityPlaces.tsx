@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import { ChevronLeft, Navigation, MapPin } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { PlaceDetailSheet } from '../components/PlaceDetailSheet';
 import { toast } from 'sonner';
 import mapImage from 'figma:asset/3f754f9ede9dbc8280b31cd8814125d84dcaf398.png'; // Reuse existing map image or similar

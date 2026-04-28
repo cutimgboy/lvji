@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router';
 import { ChevronLeft, Map as MapIcon, Navigation } from 'lucide-react';
-import { motion, useMotionValue, useTransform } from 'motion/react';
+import { motion, useMotionValue, useTransform } from 'framer-motion';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import mapImage from 'figma:asset/3f754f9ede9dbc8280b31cd8814125d84dcaf398.png'; // Reusing map image
 

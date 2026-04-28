@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router';
 import { MessageCircle, List, CloudRain, Map, MapPin as MapPinIcon, ListOrdered, Calendar, Navigation, Clock, Trash2 } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
-import { motion, AnimatePresence, useAnimation } from 'motion/react';
+import { motion, AnimatePresence, useAnimation } from 'framer-motion';
 
 const ORDERS = [
   // --- 酒店 (Hotel) ---

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import { ChevronLeft, MoreHorizontal, Layers, Trash2, X } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 
 // Mock photos data
 const PHOTOS_DATA = Array.from({ length: 48 }, (_, i) => ({
